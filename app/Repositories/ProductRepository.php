@@ -10,7 +10,7 @@ class ProductRepository implements ProductRepositoryInterface
 
     public function save(array $payload)
     {
-        // TODO: Implement save() method.
+        return Product::create($payload);
     }
 
     public function upsert(array $upsertPayload)
